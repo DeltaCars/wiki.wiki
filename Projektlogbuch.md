@@ -12,13 +12,11 @@ _Die folgenden Personen waren an diesem Tag anwesend:_
 - [ ] Tobias Thiemann (@Tabisch)
 
 ## Was wurde heute gemacht?
-```text
 - Erstellen des Github Repositorys
 - Auswahl des Mockup Tools (https://www.figma.com)
 - Erstellen eines Logos mit Figma
 - Erstellen eines Wikis im Github Repository
 - Erstellen eines Projektlogbuchs im Wiki
 - Erstellen eines Projektes im Github Repository für die Planung
-```
 
 ## Plan für die kommende Woche
