@@ -18,6 +18,7 @@ _Die folgenden Personen waren an diesem Tag anwesend:_
 - Erstellen eines Logos mit Figma
 - Erstellen eines Wikis im Github Repository
 - Erstellen eines Projektlogbuchs im Wiki
+- Erstellen eines Projektes im Github Repository für die Planung
 ```
 
 ## Plan für die kommende Woche
