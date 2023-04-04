@@ -1,4 +1,4 @@
-# 04.04.2023
+# 04.04.2023 - Erste Vorlesungswoche
 
 ## Anwesenheit
 
