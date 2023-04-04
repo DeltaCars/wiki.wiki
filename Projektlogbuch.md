@@ -20,3 +20,8 @@ _Die folgenden Personen waren an diesem Tag anwesend:_
 - Erstellen eines Projektes im Github Repository für die Planung
 
 ## Plan für die kommende Woche
+- Architekturentwurf https://github.com/DeltaCars/project/issues/4
+- Zusätzliche Diagramme zu BPMN-Diagrammen erstellen
+    - Klassendiagramm https://github.com/DeltaCars/project/issues/18
+    - Anwendungsfalldiagramme https://github.com/DeltaCars/project/issues/19
+    - Sequenzdiagramme https://github.com/DeltaCars/project/issues/20
