@@ -46,7 +46,7 @@ _Die folgenden Personen waren an diesem Tag anwesend:_
 - [ ] Tobias Thiemann (@Tabisch)
 
 ## Was wurde heute gemacht?
-- Die benötigten Funktionen unserer Anwendung weiter ausgearbeitet
+- Die benötigten Funktionen unserer Anwendung weiter abgesteckt (Auf Basis der Geschäftsfälle)
 - Klassendiagramm erweitert
 - Vercel Pricing geprüft, für das Hosting
 - Supabase Pricing für das Datenbank Hosting evaluiert
