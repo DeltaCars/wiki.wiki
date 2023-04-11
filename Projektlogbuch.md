@@ -19,6 +19,9 @@ _Die folgenden Personen waren an diesem Tag anwesend:_
 - Erstellen eines Projektlogbuchs im Wiki
 - Erstellen eines Projektes im Github Repository für die Planung
 
+## Zeitlicher Rahmen
+8:15 Uhr - 13:00 Uhr
+
 ## Plan für die kommende Woche
 - Architekturentwurf https://github.com/DeltaCars/project/issues/4
 - Zusätzliche Diagramme zu BPMN-Diagrammen erstellen
@@ -46,6 +49,8 @@ _Die folgenden Personen waren an diesem Tag anwesend:_
 - Die benötigten Funktionen unserer Anwendung weiter ausgearbeitet
 - Klassendiagramm erweitert
 
+## Zeitlicher Rahmen
+8:15 - 
 
 ## Plan für die kommende Woche
 - 
