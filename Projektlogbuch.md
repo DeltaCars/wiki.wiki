@@ -14,8 +14,8 @@ _Die folgenden Personen waren an diesem Tag anwesend:_
 ## Was wurde heute gemacht?
 - Die benötigten Funktionen unserer Anwendung weiter abgesteckt (Auf Basis der Geschäftsfälle)
 - Klassendiagramm erweitert (https://github.com/DeltaCars/project/issues/18)
-- Vercel Pricing geprüft, für das Hosting
-- Supabase Pricing für das Datenbank Hosting evaluiert
+- Vercel Pricing geprüft, für das Hosting (https://vercel.com/pricing)
+- Supabase Pricing für das Datenbank Hosting evaluiert (https://supabase.com/pricing)
 - Projektstand mit Prof. Kruse besprochen
 - Anwendungsfalldiagramme erstellt (https://github.com/DeltaCars/project/issues/19)
 
