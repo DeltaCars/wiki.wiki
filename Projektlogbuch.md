@@ -18,9 +18,10 @@ _Die folgenden Personen waren an diesem Tag anwesend:_
 - Supabase Pricing für das Datenbank Hosting evaluiert (https://supabase.com/pricing)
 - Projektstand mit Prof. Kruse besprochen
 - Anwendungsfalldiagramme erstellt (https://github.com/DeltaCars/project/issues/19)
+- Sequenzdiagramme gemeinsam skizziert 
 
 ## Zeitlicher Rahmen
-8:15 - 
+8:15 - 13:00
 
 ## Plan für die kommende Woche
 - 
