@@ -48,6 +48,9 @@ _Die folgenden Personen waren an diesem Tag anwesend:_
 ## Was wurde heute gemacht?
 - Die benötigten Funktionen unserer Anwendung weiter ausgearbeitet
 - Klassendiagramm erweitert
+- Vercel Pricing geprüft, für das Hosting
+- Supabase Pricing für das Datenbank Hosting evaluiert
+- Projektstand mit Prof. Kruse besprochen
 
 ## Zeitlicher Rahmen
 8:15 - 
