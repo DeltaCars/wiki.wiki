@@ -21,7 +21,7 @@ _Die folgenden Personen waren an diesem Tag anwesend:_
 - Sequenzdiagramme gemeinsam skizziert 
 
 ## Zeitlicher Rahmen
-8:15 Uhr - 13:00 Uhr
+10:00 Uhr - 13:00 Uhr
 
 ## Plan für die kommende Woche
 - Die beiden skizzierten Sequenzdiagramme in Draw.io umsetzen
@@ -52,7 +52,7 @@ _Die folgenden Personen waren an diesem Tag anwesend:_
 - Erstellen eines Projektes im Github Repository für die Planung
 
 ## Zeitlicher Rahmen
-8:15 Uhr - 13:00 Uhr
+9:30 Uhr - 13:00 Uhr
 
 ## Plan für die kommende Woche
 - Architekturentwurf https://github.com/DeltaCars/project/issues/4
