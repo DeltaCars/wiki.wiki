@@ -25,3 +25,27 @@ _Die folgenden Personen waren an diesem Tag anwesend:_
     - Klassendiagramm https://github.com/DeltaCars/project/issues/18
     - Anwendungsfalldiagramme https://github.com/DeltaCars/project/issues/19
     - Sequenzdiagramme https://github.com/DeltaCars/project/issues/20
+
+
+
+
+# 11.04.2023 - Zweite Vorlesungswoche
+
+## Anwesenheit
+
+_Die folgenden Personen waren an diesem Tag anwesend:_
+
+<!-- war eine Personen nicht anwesend, das X aus der Box löschen -->
+- [X] David Ruitter (@davidrui6)
+- [X] Christoph Nienhaus (@shadow578)
+- [X] Eric Bennemann (@be85832)
+- [X] Rafael Koenig (@rkoenig1904)
+- [ ] Tobias Thiemann (@Tabisch)
+
+## Was wurde heute gemacht?
+- Planung der benötigten Funktionen unserer Anwendung weiter ausarbeiten
+
+
+## Plan für die kommende Woche
+- 
+- 
