@@ -24,8 +24,9 @@ _Die folgenden Personen waren an diesem Tag anwesend:_
 8:15 Uhr - 13:00 Uhr
 
 ## Plan für die kommende Woche
-- Sequenzdiagramme in Draw.io umsetzen
-- 
+- Die beiden skizzierten Sequenzdiagramme in Draw.io umsetzen
+- Ein weiteres Sequenzdiagramm erstellen und in Draw.io umsetzen
+- Beginnen mit den Mockups (Ideen sammeln)
 
 
 
