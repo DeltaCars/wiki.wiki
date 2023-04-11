@@ -43,7 +43,8 @@ _Die folgenden Personen waren an diesem Tag anwesend:_
 - [ ] Tobias Thiemann (@Tabisch)
 
 ## Was wurde heute gemacht?
-- Planung der benötigten Funktionen unserer Anwendung weiter ausarbeiten
+- Die benötigten Funktionen unserer Anwendung weiter ausgearbeitet
+- Klassendiagramm erweitert
 
 
 ## Plan für die kommende Woche
