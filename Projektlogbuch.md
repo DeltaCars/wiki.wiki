@@ -14,7 +14,7 @@ _Die folgenden Personen waren an diesem Tag anwesend:_
 ## Was wurde heute gemacht?
 - UML Sequenzdiagramm 3 und 4 skizziert
 - UML Sequenzdiagramm 2 in Draw.io umgesetzt
-- Mockups vorgezeichnet auf Basis der Sixt Seite (Verlinkung zur Issue hinzufügen)
+- Mockups für die Fahrzeugliste und die Detailansicht vorgezeichnet auf Basis der Sixt Seite (https://github.com/DeltaCars/project/issues/7) (https://github.com/DeltaCars/project/issues/8)
 - Projektstand mit Prof. Kruse besprochen
 
 
