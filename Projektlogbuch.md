@@ -1,4 +1,4 @@
-# 18.04.2023 - Zweite Vorlesungswoche
+# 18.04.2023 - Dritte Vorlesungswoche
 
 ## Anwesenheit
 
