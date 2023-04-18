@@ -1,3 +1,33 @@
+# 18.04.2023 - Zweite Vorlesungswoche
+
+## Anwesenheit
+
+_Die folgenden Personen waren an diesem Tag anwesend:_
+
+<!-- war eine Personen nicht anwesend, das X aus der Box löschen -->
+- [ ] David Ruitter (@davidrui6)
+- [X] Christoph Nienhaus (@shadow578)
+- [X] Eric Bennemann (@be85832)
+- [X] Rafael Koenig (@rkoenig1904)
+- [X] Tobias Thiemann (@Tabisch)
+
+## Was wurde heute gemacht?
+- UML Sequenzdiagramm 3 und 4 skizziert
+- UML Sequenzdiagramm 2 in Draw.io umgesetzt
+- Mockups vorgezeichnet auf Basis der Sixt Seite (Verlinkung zur Issue hinzufügen)
+- Projektstand mit Prof. Kruse besprochen
+
+
+## Zeitlicher Rahmen
+10:30 Uhr - 12:00 Uhr
+
+## Plan für die kommende Woche
+- Die beiden skizzierten Sequenzdiagramme in Draw.io umsetzen
+- Mockups in Figma grob umsetzen um sie in der kommenden Woche besprechen zu können
+
+
+
+
 # 11.04.2023 - Zweite Vorlesungswoche
 
 ## Anwesenheit
