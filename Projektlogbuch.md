@@ -16,6 +16,7 @@ _Die folgenden Personen waren an diesem Tag anwesend:_
 - Die Mockups [Fahrzeugliste](https://github.com/DeltaCars/project/issues/7) und [Detailansicht](https://github.com/DeltaCars/project/issues/8) in Figma umgesetzt
 - Möglichkeiten der Konvertierung von Figma in Code evaluiert (Chakra UI Figpilot)
 - Projektstand mit Prof. Kruse besprochen
+- Bugfix in Anwendungsfalldiagrammen
 
 
 ## Zeitlicher Rahmen
