@@ -1,3 +1,33 @@
+# 25.04.2023 - Vierte Vorlesungswoche
+
+## Anwesenheit
+
+_Die folgenden Personen waren an diesem Tag anwesend:_
+
+<!-- war eine Personen nicht anwesend, das X aus der Box löschen -->
+- [ ] David Ruitter (@davidrui6)
+- [X] Christoph Nienhaus (@shadow578)
+- [X] Eric Bennemann (@be85832)
+- [X] Rafael Koenig (@rkoenig1904)
+- [X] Tobias Thiemann (@Tabisch)
+
+## Was wurde heute gemacht?
+- UML Sequenzdiagramm 3 und 4 in Draw.io umgesetzt
+- Die Mockups [Fahrzeugliste](https://github.com/DeltaCars/project/issues/7) und [Detailansicht](https://github.com/DeltaCars/project/issues/8) in Figma umgesetzt
+- Möglichkeiten der Konvertierung von Figma in Code evaluiert (Chakra UI Figpilot)
+- Projektstand mit Prof. Kruse besprochen
+
+
+## Zeitlicher Rahmen
+08:15 Uhr - 10:30 Uhr
+
+## Plan für die kommende Woche
+- T3 Stack aufsetzen
+- Mit der Implementierung beginnen
+
+
+
+
 # 18.04.2023 - Dritte Vorlesungswoche
 
 ## Anwesenheit
