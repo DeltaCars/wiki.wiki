@@ -18,13 +18,18 @@ _Die folgenden Personen waren an diesem Tag anwesend:_
 - API für das Abrufen der Fahrzeuge erstellt
 - Seite für das abrufen der Fahrzeugliste erstellt
 - Beispieldaten von Sixt per UI-Path heruntergeladen
+- Figma Komponenten überarbeitet
+
+![image](https://user-images.githubusercontent.com/116106321/235632868-42190070-d3d0-4548-8b5f-e54043176c7f.png)
 
 
 ## Zeitlicher Rahmen
 08:15 Uhr - 11:15 Uhr
 
 ## Plan für die kommende Woche
-- TBA
+- Filter zum cars.getAll Endpunkt hinzufügen
+- Figma Komponenten für Listen und Detailansicht fertigstellen
+- Login und Register Seiten anpassen
 
 
 
