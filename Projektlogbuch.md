@@ -1,3 +1,34 @@
+# 02.05.2023 - Fünfte Vorlesungswoche
+
+## Anwesenheit
+
+_Die folgenden Personen waren an diesem Tag anwesend:_
+
+<!-- war eine Personen nicht anwesend, das X aus der Box löschen -->
+- [X] David Ruitter (@davidrui6)
+- [X] Christoph Nienhaus (@shadow578)
+- [X] Eric Bennemann (@be85832)
+- [X] Rafael Koenig (@rkoenig1904)
+- [X] Tobias Thiemann (@Tabisch)
+
+## Was wurde heute gemacht?
+- Repository für die Anwendung angelegt
+- T3 Stack aufgesetzt
+- Datenbankschema in Prisma umgesetzt
+- API für das Abrufen der Fahrzeuge erstellt
+- Seite für das abrufen der Fahrzeugliste erstellt
+- Beispieldaten von Sixt per UI-Path heruntergeladen
+
+
+## Zeitlicher Rahmen
+08:15 Uhr - 11:15 Uhr
+
+## Plan für die kommende Woche
+- TBA
+
+
+
+
 # 25.04.2023 - Vierte Vorlesungswoche
 
 ## Anwesenheit
