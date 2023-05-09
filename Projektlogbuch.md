@@ -1,3 +1,64 @@
+<!--
+# dd.mm.2023 - x-te Vorlesungswoche
+
+## Anwesenheit
+
+_Die folgenden Personen waren an diesem Tag anwesend:_
+
+- [X] David Ruitter (@davidrui6)
+- [X] Christoph Nienhaus (@shadow578)
+- [X] Eric Bennemann (@be85832)
+- [X] Rafael Koenig (@rkoenig1904)
+- [X] Tobias Thiemann (@Tabisch)
+
+## Was wurde heute gemacht?
+
+## Zeitlicher Rahmen
+08:15 Uhr - 12:00 Uhr
+
+## Plan für die kommende Woche
+-->
+
+# 09.05.2023 - Sechste Vorlesungswoche
+
+## Anwesenheit
+
+_Die folgenden Personen waren an diesem Tag anwesend:_
+
+<!-- war eine Personen nicht anwesend, das X aus der Box löschen -->
+- [X] David Ruitter (@davidrui6)
+- [X] Christoph Nienhaus (@shadow578)
+- [ ] Eric Bennemann (@be85832)
+- [X] Rafael Koenig (@rkoenig1904)
+- [X] Tobias Thiemann (@Tabisch)
+
+## Was wurde heute gemacht?
+alle
+- Backlogpflege
+
+@david-whs
+- Detailseite weiter designed
+
+@Tabisch
+- Mit dem Design für die Leadseite begonnen
+
+@shadow578
+- Klassendiagramm angepasst und inkonsistenzen aufgelöst
+- Datenbankschema angepasst
+- Datenimporter repariert
+
+@rkoenig1904
+- Template für Rechnungen in Word erstellt
+- Zeiterfassung aufgesetzt
+
+## Zeitlicher Rahmen
+08:15 Uhr - 12:00 Uhr
+
+## Plan für die kommende Woche
+- Übergang von Designs auf echte Komponenten und Seiten
+
+
+
 # 02.05.2023 - Fünfte Vorlesungswoche
 
 ## Anwesenheit
