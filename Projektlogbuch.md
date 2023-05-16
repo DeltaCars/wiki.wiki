@@ -50,7 +50,7 @@ _Die folgenden Personen waren an diesem Tag anwesend:_
 @rkoeing1904
 - Projektkostenplanung erstellt
 - Rechnung überarbeitet
-[DeltaCarsRechnung.pdf](https://github.com/DeltaCars/wiki/files/11486432/DeltaCarsRechnung01.pdf)
+[DeltaCarsRechnung](https://github.com/DeltaCars/wiki/files/11486432/DeltaCarsRechnung01.pdf)
 
 
 @david-whs
