@@ -52,6 +52,7 @@ _Die folgenden Personen waren an diesem Tag anwesend:_
 @david-whs
 - Storybook für isolierte Komponentenentwicklung zur App hinzugefügt (https://storybook.js.org/)
 ![image](https://github.com/DeltaCars/wiki/assets/116106321/110f156c-86ee-45e3-afa1-bb4f0c3bb52c)
+- Komponenten mit Hilfe des Storybooks begonnen entwicklen
 ![image](https://github.com/DeltaCars/wiki/assets/73835171/155ab3cc-7da2-4e5c-836a-5dc09677536d)
 
 
