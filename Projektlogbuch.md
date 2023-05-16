@@ -41,6 +41,13 @@ _Die folgenden Personen waren an diesem Tag anwesend:_
 - Erweiterung des Lead Mockups 
 - Mockups für die Verkaufs-/ Serviceprozesse erstellt
 
+@shadow578
+- Implementierung der apis für den Zugriff auf die Car und Lead Tabellen
+- Implementierung eines list endpoints für die Filterung von Fahrzeugen und Lead, sowie der Sortierung der Fahrzeuge
+[Pull request] (https://github.com/DeltaCars/page/pull/3)
+
+@rkoeing1904
+
 @david-whs
 - Storybook für isolierte Komponentenentwicklung zur App hinzugefügt (https://storybook.js.org/)
 ![image](https://github.com/DeltaCars/wiki/assets/116106321/110f156c-86ee-45e3-afa1-bb4f0c3bb52c)
