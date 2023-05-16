@@ -44,7 +44,7 @@ _Die folgenden Personen waren an diesem Tag anwesend:_
 @shadow578
 - Implementierung der apis für den Zugriff auf die Car und Lead Tabellen
 - Implementierung eines list endpoints für die Filterung von Fahrzeugen und Lead, sowie der Sortierung der Fahrzeuge
-- [Pull request] (https://github.com/DeltaCars/page/pull/3)
+- [Pull request](https://github.com/DeltaCars/page/pull/3)
 
 @rkoeing1904
 
