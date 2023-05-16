@@ -94,6 +94,6 @@ Außerdem die verfügbare Zeit und die übrigen Aufgaben regelmäßíg geprüft,
 
 
 ## Quellen:
-- SpringerLink: Management von IT-Projekten von Hans W. Wieczorrek, Peter Mertens
+- SpringerLink: Management von IT-Projekten von Hans W. Wieczorrek, Peter Mertens (https://link.springer.com/book/10.1007/978-3-642-16127-8)
 - https://www.timetrackapp.com/blog/risikoanalyse-projekte/
 - https://wirtschaftslexikon.gabler.de/definition/risikomanagement-42454
