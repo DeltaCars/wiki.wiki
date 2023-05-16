@@ -39,7 +39,7 @@ _Die folgenden Personen waren an diesem Tag anwesend:_
 
 @Tabisch
 - Erweiterung des Lead Mockups 
-- Mockup für die Verkaufsprozesse erstellt
+- Mockups für die Verkaufs-/ Serviceprozesse erstellt
 
 @david-whs
 - Storybook für isolierte Komponentenentwicklung zur App hinzugefügt (https://storybook.js.org/)
