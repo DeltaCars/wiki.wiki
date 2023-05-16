@@ -33,7 +33,10 @@ _Die folgenden Personen waren an diesem Tag anwesend:_
 
 ## Was wurde heute gemacht?
 @be85832
-Überarbeitung des GANTT Diagramms
+- Überarbeitung des GANTT Diagramms
+- Risikoanalyse durchgeführt und dokumentiert
+- Mockup Car Administration
+
 
 @david-whs
 - Storybook für isolierte Komponentenentwicklung zur App hinzugefügt (https://storybook.js.org/)
