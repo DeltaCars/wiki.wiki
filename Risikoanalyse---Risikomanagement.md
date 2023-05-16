@@ -34,18 +34,18 @@ Abhängigkeiten und Wechselwirkungen sind bekannt.
 
 ### Projektmanagement
 
-=> Planungsqualität
-=> Kommunikation
+- Planungsqualität
+- Kommunikation
 
 ### Technische Probleme
 
-=> Skill Anforderungen / neue Technologien
-=> Komplexität
+- Skill Anforderungen / neue Technologien
+- Komplexität
 
 ### Organisatorische
 
-=> Entscheidungen
-=> Prioritäten
+- Entscheidungen
+- Prioritäten
 
 # Die konkreten Risiken der Risikofelder bei der Delta Cars sind:
 
