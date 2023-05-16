@@ -37,6 +37,9 @@ _Die folgenden Personen waren an diesem Tag anwesend:_
 - Risikoanalyse durchgeführt und dokumentiert
 - Mockup Car Administration
 
+@Tabisch
+- Erweiterung des Lead Mockups 
+- Mockup für die Verkaufsprozesse erstellt
 
 @david-whs
 - Storybook für isolierte Komponentenentwicklung zur App hinzugefügt (https://storybook.js.org/)
