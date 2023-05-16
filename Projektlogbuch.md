@@ -35,6 +35,11 @@ _Die folgenden Personen waren an diesem Tag anwesend:_
 @be85832
 Überarbeitung des GANTT Diagramms
 
+@david-whs
+- Storybook für isolierte Komponentenentwicklung zur App hinzugefügt (https://storybook.js.org/)
+![image](https://github.com/DeltaCars/wiki/assets/116106321/110f156c-86ee-45e3-afa1-bb4f0c3bb52c)
+
+
 ## Zeitlicher Rahmen
 08:15 Uhr - 12:00 Uhr
 
