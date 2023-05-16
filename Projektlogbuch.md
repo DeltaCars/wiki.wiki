@@ -48,6 +48,10 @@ _Die folgenden Personen waren an diesem Tag anwesend:_
 - Implementierung eines list endpoints für die Filterung von Fahrzeugen und Lead, sowie der Sortierung der Fahrzeuge [Pull request](https://github.com/DeltaCars/page/pull/3)
 
 @rkoeing1904
+- Projektkostenplanung erstellt
+- Rechnung überarbeitet
+[DeltaCarsRechnung01.pdf](https://github.com/DeltaCars/wiki/files/11486432/DeltaCarsRechnung01.pdf)
+
 
 @david-whs
 - Storybook für isolierte Komponentenentwicklung zur App hinzugefügt (https://storybook.js.org/)
