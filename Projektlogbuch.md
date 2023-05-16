@@ -19,6 +19,29 @@ _Die folgenden Personen waren an diesem Tag anwesend:_
 ## Plan für die kommende Woche
 -->
 
+# 16.05.2023 - Siebte Vorlesungswoche
+
+## Anwesenheit
+
+_Die folgenden Personen waren an diesem Tag anwesend:_
+
+- [X] David Ruitter (@davidrui6)
+- [X] Christoph Nienhaus (@shadow578)
+- [X] Eric Bennemann (@be85832)
+- [X] Rafael Koenig (@rkoenig1904)
+- [X] Tobias Thiemann (@Tabisch)
+
+## Was wurde heute gemacht?
+@be85832
+Überarbeitung des GANTT Diagramms
+
+## Zeitlicher Rahmen
+08:15 Uhr - 12:00 Uhr
+
+## Plan für die kommende Woche
+
+
+
 # 09.05.2023 - Sechste Vorlesungswoche
 
 ## Anwesenheit
