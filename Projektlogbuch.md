@@ -54,6 +54,8 @@ Siehe https://github.com/DeltaCars/db-data-tools/pull/2
 
 
 @david-whs
+- Eine Komponente für die Fahrzeugvorschau aus dem Design in Figma entwickelt.
+![image](https://github.com/DeltaCars/wiki/assets/116106321/cfcce4cd-a0a0-47f0-a48e-d3e57e662e22)
 
 
 
