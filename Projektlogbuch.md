@@ -19,7 +19,7 @@ _Die folgenden Personen waren an diesem Tag anwesend:_
 ## Plan für die kommende Woche
 -->
 
-# 23.05.2023 - Siebte Vorlesungswoche
+# 23.05.2023 - Achte Vorlesungswoche
 
 ## Anwesenheit
 
