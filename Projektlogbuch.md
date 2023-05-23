@@ -34,6 +34,10 @@ _Die folgenden Personen waren an diesem Tag anwesend:_
 ## Was wurde heute gemacht?
 @be85832
 - Überarbeitung der Sequenzdiagramme (Beschreibungen angepasst und ergänzt)
+- Erstellen einer Dropdown Komponente zur Auswahl der Filter:
+![grafik](https://github.com/DeltaCars/wiki/assets/73835171/7de094d5-0239-4398-a9fa-62cf9a10f501)
+![grafik](https://github.com/DeltaCars/wiki/assets/73835171/85205485-1947-46ec-b3e4-9845f9d58677)
+
 
 
 
