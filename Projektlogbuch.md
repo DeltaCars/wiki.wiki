@@ -37,6 +37,7 @@ _Die folgenden Personen waren an diesem Tag anwesend:_
 - Erstellen einer Dropdown Komponente zur Auswahl der Filter:
 ![grafik](https://github.com/DeltaCars/wiki/assets/73835171/7de094d5-0239-4398-a9fa-62cf9a10f501)
 ![grafik](https://github.com/DeltaCars/wiki/assets/73835171/85205485-1947-46ec-b3e4-9845f9d58677)
+- Ergänzung des Wikis um einen Figma Zugriffslink
 
 
 
