@@ -43,6 +43,7 @@ _Die folgenden Personen waren an diesem Tag anwesend:_
 
 
 @Tabisch
+- Daten weiter aufbereitet
 
 
 @shadow578
