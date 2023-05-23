@@ -47,6 +47,9 @@ _Die folgenden Personen waren an diesem Tag anwesend:_
 
 @shadow578
 
+Generieren und Importieren von Daten für Kunden (Tabelle Customers), Vertriebsma. (Tabelle SalesAgent), und Leads (Tabelle Leads) mittels OpenAI-API.
+Siehe https://github.com/DeltaCars/db-data-tools/pull/2
+
 @rkoeing1904
 
 
