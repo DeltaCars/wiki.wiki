@@ -54,7 +54,7 @@ Siehe https://github.com/DeltaCars/db-data-tools/pull/2
 @rkoeing1904
 - Projektkostenplanung überarbeitet
 - Soll/Ist Tabelle erstellt
-- Verkaufsbelegt für Endkunden in HTML
+- Verkaufsbelegt für Endkunden in HTML erstellt
 
 
 @david-whs
