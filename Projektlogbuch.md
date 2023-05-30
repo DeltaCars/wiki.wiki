@@ -19,6 +19,34 @@ _Die folgenden Personen waren an diesem Tag anwesend:_
 ## Plan für die kommende Woche
 -->
 
+
+# 30.05.2023 - 9. Vorlesungswoche
+
+## Anwesenheit
+
+_Die folgenden Personen waren an diesem Tag anwesend:_
+
+- [X] David Ruitter (@davidrui6)
+- [X] Christoph Nienhaus (@shadow578)
+- [X] Eric Bennemann (@be85832)
+- [X] Rafael Koenig (@rkoenig1904)
+- [X] Tobias Thiemann (@Tabisch)
+
+## Was wurde heute gemacht?
+
+@shadow578 und @be85832:
+
+implementierung API für verfügbare Filteroptionen (https://github.com/DeltaCars/page/pull/41).
+
+
+## Zeitlicher Rahmen
+08:15 Uhr - 12:00 Uhr
+
+## Plan für die kommende Woche
+
+
+
+
 # 23.05.2023 - Achte Vorlesungswoche
 
 ## Anwesenheit
