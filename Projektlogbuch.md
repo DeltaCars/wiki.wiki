@@ -36,7 +36,13 @@ _Die folgenden Personen waren an diesem Tag anwesend:_
 
 @shadow578 und @be85832:
 
-implementierung API für verfügbare Filteroptionen (https://github.com/DeltaCars/page/pull/41).
+Implementierung API für verfügbare Filteroptionen (https://github.com/DeltaCars/page/pull/41).
+
+Neue FilterBox Komponente erstellt und die vorhandene Dropdown Komponente integriert.
+Allerdings noch nicht vollständig fertiggestellt:
+![grafik](https://github.com/DeltaCars/wiki/assets/73835171/21ff3a99-402e-4b1c-aea8-bf09d12aa934)
+
+
 
 
 ## Zeitlicher Rahmen
