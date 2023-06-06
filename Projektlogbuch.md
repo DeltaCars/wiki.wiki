@@ -35,6 +35,8 @@ _Die folgenden Personen waren an diesem Tag anwesend:_
 
 @Tabisch und @be85832:
 Lead Übersicht umgesetzt:
+![image](https://github.com/DeltaCars/wiki/assets/26881335/38e40450-7c25-4c93-b0d3-171a8c89b08d)
+
 
 
 ## Zeitlicher Rahmen
