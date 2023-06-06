@@ -33,6 +33,8 @@ _Die folgenden Personen waren an diesem Tag anwesend:_
 
 ## Was wurde heute gemacht?
 
+@Tabisch und @be85832:
+Lead Übersicht umgesetzt:
 
 
 ## Zeitlicher Rahmen
