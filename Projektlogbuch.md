@@ -19,6 +19,30 @@ _Die folgenden Personen waren an diesem Tag anwesend:_
 ## Plan für die kommende Woche
 -->
 
+# 13.06.2023 - x-te Vorlesungswoche
+
+## Anwesenheit
+
+_Die folgenden Personen waren an diesem Tag anwesend:_
+
+- [X] David Ruitter (@davidrui6)
+- [X] Christoph Nienhaus (@shadow578)
+- [X] Eric Bennemann (@be85832)
+- [X] Rafael Koenig (@rkoenig1904)
+- [X] Tobias Thiemann (@Tabisch)
+
+## Was wurde heute gemacht?
+
+@shadow578 und @be85832:
+
+- Implementierung Favoriten (API + UI)
+- PRs mergen
+
+
+## Zeitlicher Rahmen
+08:15 Uhr - 12:00 Uhr
+
+
 # 06.06.2023 - 10. Vorlesungswoche
 
 ## Anwesenheit
