@@ -37,7 +37,13 @@ _Die folgenden Personen waren an diesem Tag anwesend:_
 
 - Implementierung Favoriten (API + UI)
 - PRs mergen
+- Image für Bilder erstellen
 
+@Tabisch
+
+- PRs lesen und freigeben
+- DMS aufsetzen
+- 
 
 ## Zeitlicher Rahmen
 08:15 Uhr - 12:00 Uhr
