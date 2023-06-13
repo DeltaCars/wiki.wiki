@@ -43,7 +43,7 @@ _Die folgenden Personen waren an diesem Tag anwesend:_
 
 - PRs lesen und freigeben
 - DMS aufsetzen
-- 
+- Docker Image für Bilder erstellen
 
 ## Zeitlicher Rahmen
 08:15 Uhr - 12:00 Uhr
