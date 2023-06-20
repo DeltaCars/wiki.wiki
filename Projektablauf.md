@@ -2,10 +2,11 @@
 - Teamfindung und Prüfung der Aufgabenstellung 
   - BMN Diagramme aus dem letzten Semester als Grundlage für die Planung nehmen
 - Aufsetzen der Github Organisation, aufteilt in:
-  - Wiki => Zentrale Sammlung aller Teilgebiete, sowie der Wöchentlichen Tätigkeitsberichte
+  - Wiki => Zentrale Sammlung aller Teilgebiete, sowie der Wöchentlichen Logbucheinträge
   - Anwendungsrepository
   - Produktbacklog (Github Project)
   - Diagrammrepository
+  - Projekt Logbuch
 - Erstellung eines Gantt Diagramms
 - Auswahl des verwendeten Tools
 - Auswahl des Technologie Stacks
