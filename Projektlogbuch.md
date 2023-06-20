@@ -54,6 +54,9 @@ _Die folgenden Personen waren an diesem Tag anwesend:_
   - Direktzahlung Preis ist nicht passend, muss durch 100 geteilt werden
 
 
+@shadow578:
+- Implementierung Landingpage
+
 
 ## Zeitlicher Rahmen
 08:15 Uhr - 12:00 Uhr
