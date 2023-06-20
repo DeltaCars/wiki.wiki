@@ -35,6 +35,11 @@ _Die folgenden Personen waren an diesem Tag anwesend:_
 
 ## Was wurde heute gemacht?
 
+@be85832
+- Reservierung und Probefahrt Buchungsfunktions erstellt / Änderungen der Zwischenzeitlichen Änderungen reviewed
+- Anpassungen am Reservierung und Proberfahrt Branch umgesetzt (SalesAgentId entfernt, Toast hinzugefügt, Unbenutze Imports entfernt)
+- Datenbankschema angepasst für die Reservierung und Probefahrt (SalesAgentId ist optional)
+
 ## Zeitlicher Rahmen
 08:15 Uhr - 12:00 Uhr
 
