@@ -44,7 +44,7 @@ _Die folgenden Personen waren an diesem Tag anwesend:_
   - Unbenutze Imports entfernt
   - Buttons in die CarPreviewCard eingebunden:
 ![grafik](https://github.com/DeltaCars/wiki/assets/73835171/d7cfdc61-2295-4106-b956-fd6e5cde4291)
-- Kleine Verbesserungen nach der Besprechung des Standes
+- Kleine Verbesserungen nach der Besprechung des aktuellen Stands
   - Entfernen von Reservieren und Probefahrt Button für Mitarbeiter
   - Navbar ausgewähltes Element Highlight farbe
   - Finanzierungstab entfernen
