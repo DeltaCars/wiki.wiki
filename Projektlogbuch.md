@@ -57,6 +57,9 @@ _Die folgenden Personen waren an diesem Tag anwesend:_
 @shadow578:
 - Implementierung Landingpage
 
+@Tabisch
+- Erstellung Dockerbuild
+
 
 ## Zeitlicher Rahmen
 08:15 Uhr - 12:00 Uhr
