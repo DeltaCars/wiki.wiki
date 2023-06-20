@@ -1,9 +1,4 @@
-[Projektkosten.pdf](https://github.com/DeltaCars/wiki/files/11597221/Projektkosten.pdf)
-
-
-[Personalkosten.pdf](https://github.com/DeltaCars/wiki/files/11597318/Personalkosten.pdf)
-
-
-[Kundenrechung.pdf](https://github.com/DeltaCars/wiki/files/11597357/Kundenrechung.pdf)
-
+[Personalkosten.pdf](https://github.com/DeltaCars/wiki/files/11797810/Personalkosten.pdf)
+[Kundenrechnung.pdf](https://github.com/DeltaCars/wiki/files/11797807/Kundenrechnung.pdf)
 [Verkaufsbeleg.txt](https://github.com/DeltaCars/wiki/files/11598069/Verkaufsbeleg.txt)
+[Soll - Ist Vergleich.pdf](https://github.com/DeltaCars/wiki/files/11797825/Soll.-.Ist.Vergleich.pdf)
