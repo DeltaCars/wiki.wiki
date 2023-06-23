@@ -1,6 +1,6 @@
 # Wie lief unser Projekt ab
 - Teamfindung und Prüfung der Aufgabenstellung 
-  - BMN Diagramme aus dem letzten Semester als Grundlage für die Planung nehmen
+  - BPMN Diagramme aus dem letzten Semester als Grundlage für die Planung nehmen
 - Aufsetzen der Github Organisation, aufteilt in:
   - Wiki => Zentrale Sammlung aller Teilgebiete, sowie der Wöchentlichen Logbucheinträge
   - Anwendungsrepository
