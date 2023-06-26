@@ -62,7 +62,7 @@ _Die folgenden Personen waren an diesem Tag anwesend:_
 
 @rkoeing1904
 - Projektkostenplanung Final
-- 
+- Projekt Präsentation
 
 
 ## Zeitlicher Rahmen
