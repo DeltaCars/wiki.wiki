@@ -60,6 +60,10 @@ _Die folgenden Personen waren an diesem Tag anwesend:_
 @Tabisch
 - Erstellung Dockerbuild
 
+@rkoeing1904
+- Projektkostenplanung Final
+- 
+
 
 ## Zeitlicher Rahmen
 08:15 Uhr - 12:00 Uhr
