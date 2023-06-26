@@ -64,6 +64,8 @@ _Die folgenden Personen waren an diesem Tag anwesend:_
 - Projektkostenplanung Final
 - Projekt Präsentation
 
+@david-whs
+- DMS Dokumentenupload in Anwendung integriert
 
 ## Zeitlicher Rahmen
 08:15 Uhr - 12:00 Uhr
@@ -101,6 +103,11 @@ _Die folgenden Personen waren an diesem Tag anwesend:_
 - Projektkostenplanung überarbeitet
 - Soll/Ist Tabelle
 
+@david-whs
+- Cypress Tests hinzugefügt
+- Setup Skript für Entwicklung erstellt
+- Forms mit Formik Library umgesetzt
+
 ## Zeitlicher Rahmen
 08:15 Uhr - 12:00 Uhr
 
@@ -126,6 +133,8 @@ Lead Übersicht umgesetzt:
 @shadow578
 Implementierung Verkaufsassistent ("Sales Flow") https://github.com/DeltaCars/page/pull/69
 
+@david-whs
+Fahrzeugdetailseite implementiert
 
 ## Zeitlicher Rahmen
 08:15 Uhr - 12:00 Uhr
@@ -163,6 +172,8 @@ Allerdings noch nicht vollständig fertiggestellt:
 Datenanreicherung und -bereinigung
 Weiterentwickelung Mockups Lead List und Lead Page
 
+@david-whs
+Fahrzeugvorschaukomponente fertig gestellt
 
 ## Zeitlicher Rahmen
 08:15 Uhr - 12:00 Uhr
