@@ -156,7 +156,10 @@ Neue FilterBox Komponente erstellt und die vorhandene Dropdown Komponente integr
 Allerdings noch nicht vollständig fertiggestellt:
 ![grafik](https://github.com/DeltaCars/wiki/assets/73835171/21ff3a99-402e-4b1c-aea8-bf09d12aa934)
 
+@Tabisch
 
+Datenanreicherung und -bereinigung
+Weiterentwickelung Mockups Lead List und Lead Page
 
 
 ## Zeitlicher Rahmen
